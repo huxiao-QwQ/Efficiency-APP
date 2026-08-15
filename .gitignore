@@ -1,0 +1,22 @@
+*.iml
+.gradle/
+/.idea/
+/local.properties
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build
+
+# 本地构建环境（不入库）
+.android-sdk/
+.gradle-dist/
+.gradle-user/
+.android-home/
+.adb-home/
+
+# 本地交付物与临时文件
+outputs/
+work/
+*.zip

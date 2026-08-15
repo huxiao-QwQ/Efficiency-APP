@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">效率管家</string>
+
+    <!-- 底部导航 Tab -->
+    <string name="tab_home">首页</string>
+    <string name="tab_tasks">任务</string>
+    <string name="tab_habits">习惯</string>
+    <string name="tab_diary">日记</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- 首页 Home -->
+    <string name="home_greeting">你好，今天也要高效哦</string>
+    <string name="home_today_overview">今日概览</string>
+    <string name="home_overview_placeholder">任务数据将在这里汇总</string>
+    <string name="home_quick_actions">快捷入口</string>
+    <string name="home_action_stats">统计</string>
+    <string name="home_tasks_total">今日任务</string>
+    <string name="home_tasks_completed">已完成</string>
+    <string name="home_habits_checked">今日打卡</string>
+    <string name="home_diary_status">今日日记</string>
+
+    <!-- 功能占位页 -->
+    <string name="settings_placeholder">主题、提醒等设置功能建设中，敬请期待</string>
+
+    <!-- 任务模块 -->
+    <string name="tasks_add">新建任务</string>
+    <string name="tasks_edit">编辑任务</string>
+    <string name="tasks_delete">删除任务</string>
+    <string name="tasks_toggle_done">切换完成状态</string>
+    <string name="tasks_save">保存</string>
+    <string name="tasks_cancel">取消</string>
+    <string name="tasks_title">任务标题</string>
+    <string name="tasks_priority">优先级</string>
+    <string name="tasks_due_date">截止时间</string>
+    <string name="tasks_clear_date">清除截止时间</string>
+    <string name="tasks_notes">备注</string>
+    <string name="tasks_empty_title">还没有任务</string>
+    <string name="tasks_empty_hint">点击右下角按钮，创建你的第一个任务</string>
+    <string name="tasks_priority_high">高</string>
+    <string name="tasks_priority_medium">中</string>
+    <string name="tasks_priority_low">低</string>
+
+    <!-- 习惯模块 -->
+    <string name="habits_add">新建习惯</string>
+    <string name="habits_delete">删除习惯</string>
+    <string name="habits_check_in">今日打卡</string>
+    <string name="habits_save">保存</string>
+    <string name="habits_cancel">取消</string>
+    <string name="habits_name">习惯名称</string>
+    <string name="habits_weekly_goal">每周目标</string>
+    <string name="habits_days_per_week">每周 %1$d 天</string>
+    <string name="habits_empty_title">还没有习惯</string>
+    <string name="habits_empty_hint">建立一个小习惯，坚持每天打卡</string>
+    <string name="habits_summary">累计打卡 %1$d 次 · 目标每周 %2$d 天 · 最近 %3$s</string>
+    <string name="habits_no_checkin">尚未打卡</string>
+
+    <!-- 日记模块 -->
+    <string name="diary_write_reflection">写今日回顾</string>
+    <string name="diary_edit_reflection">编辑回顾</string>
+    <string name="diary_reflection_title">今日回顾</string>
+    <string name="diary_reflection_empty">今天还没有回顾，点这里记录一下</string>
+    <string name="diary_reflection_hint">今天过得怎么样？</string>
+    <string name="diary_no_events">这一天没有操作记录</string>
+    <string name="diary_save">保存</string>
+    <string name="diary_cancel">取消</string>
+    <string name="diary_delete">删除</string>
+    <string name="diary_empty_title">还没有日记内容</string>
+    <string name="diary_empty_hint">完成任务、打卡习惯后，这里会自动生成你的每日记录</string>
+    <string name="mood_good">好</string>
+    <string name="mood_normal">一般</string>
+    <string name="mood_bad">差</string>
+
+    <!-- 统计模块 -->
+    <string name="stats_title">我的统计</string>
+    <string name="stats_back">返回</string>
+    <string name="stats_encouragement_title">今日鼓励</string>
+    <string name="stats_last_7_days">近 7 天完成情况</string>
+    <string name="stats_week_summary">本周汇总</string>
+    <string name="stats_completed_tasks">完成任务</string>
+    <string name="stats_check_ins">习惯打卡</string>
+    <string name="stats_diaries">日记篇数</string>
+    <string name="stats_active_days">本周有 %1$d 天在行动，继续保持！</string>
+
+    <!-- 设置与通知 -->
+    <string name="settings_appearance">外观</string>
+    <string name="settings_color_theme">主题配色</string>
+    <string name="settings_dark_mode">深浅模式</string>
+    <string name="settings_notifications">激励通知</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_version">版本 1.0.0</string>
+    <string name="settings_copyright">软件由 bilibili@huxiao_QwQ 制作</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_default">默认</string>
+    <string name="theme_hyperos">澎湃蓝</string>
+    <string name="theme_miui">小米橙</string>
+    <string name="theme_harmony">鸿蒙蓝</string>
+    <string name="theme_sakura">樱花粉</string>
+    <string name="theme_mint">薄荷绿</string>
+    <string name="settings_instant_notify">即时激励提醒</string>
+    <string name="settings_instant_notify_desc">完成任务、习惯打卡时推送鼓励</string>
+    <string name="settings_evening_reminder">晚间总结提醒</string>
+    <string name="settings_evening_reminder_desc">每天定时提醒你回顾一天</string>
+    <string name="settings_reminder_time">提醒时间</string>
+    <string name="notification_channel_name">激励提醒</string>
+    <string name="notification_channel_desc">任务完成、打卡与晚间总结的鼓励通知</string>
+    <string name="notification_task_done_title">太棒了！🎉</string>
+    <string name="notification_task_done_text">任务「%1$s」已完成，干得漂亮！</string>
+    <string name="notification_habit_done_title">打卡成功！💪</string>
+    <string name="notification_habit_done_text">「%1$s」今日已打卡，继续保持！</string>
+    <string name="notification_evening_title">今日总结 ✨</string>
+</resources>
